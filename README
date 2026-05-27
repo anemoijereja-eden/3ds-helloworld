@@ -1,0 +1,6 @@
+basic 3DS hello world app
+
+to build:
+- run env.sh to set envvars
+- run make
+- use 3dslink to send the .3dsx file to the console
