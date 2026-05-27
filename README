@@ -4,3 +4,5 @@ to build:
 - run env.sh to set envvars
 - run make
 - use 3dslink to send the .3dsx file to the console
+
+this is mostly copied over from the devkitpro/libctru example code. some minor errors in it were corrected. feel free to use this for whatever you want.
